@@ -34,12 +34,12 @@ def main():
     return detections
 
 def optimizedModel():
-    model = YOLO("runs/detect/train3/weights/best.onnx")
+    model = YOLO("runs/detect/train4/weights/best.onnx")
 
     #warm up
     for _ in range(3):
         results = model.predict(
-            source="images/canopyTent.jpg",
+            source="./Isimsiz-video-Clipchamp-ile-yapildi-8-_mp4-0_jpg.rf.d7f368ad9a29285b70b9280a3bb2e5b6.jpg",
             imgsz=640,
             conf=0.15,
             device=0,
@@ -53,7 +53,7 @@ def optimizedModel():
     start = time.time()
     for _ in range(runs):
         results = model.predict(
-            source="images/canopyTent.jpg",
+            source="./Isimsiz-video-Clipchamp-ile-yapildi-8-_mp4-0_jpg.rf.d7f368ad9a29285b70b9280a3bb2e5b6.jpg",
             imgsz=640,
             conf=0.15,
             device=0,

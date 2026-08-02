@@ -3,7 +3,7 @@ from ultralytics import YOLO
 def main():
 
     # get the trained model
-    model = YOLO("runs/detect/train3/weights/best.pt")
+    model = YOLO("runs/detect/train4/weights/best.pt")
 
     model.export(
         format="engine",
